@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body class="hidden" onclick="removeModal()">
+    <div class="container">
+      <button id="show-modal-btn" onclick="toggleModal()">show Modal</button>
+    </div>
+
+    <div class="modal hidden">
+      <button onclick="toggleModal()" class="x-mark">x</button>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rerum labore
+        inventore optio iste, hic vel eaque aliquid qui autem explicabo,
+        temporibus sed repellendus fugiat velit distinctio quisquam asperiores
+        nostrum reprehenderit totam porro minus expedita fugit quasi
+        consequuntur? Quo aspernatur provident minima pariatur quae hic
+        architecto, id accusantium ut, tempore consectetur?
+      </p>
+
+      <button onclick="toggleModal()" class="close">close</button>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
